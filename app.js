@@ -243,7 +243,7 @@ Object.entries(RELEASE_URLS).forEach(([key, raw]) => {
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
   link.innerHTML = original.innerHTML;
-  const actionKey = key === 'data' ? 'resource.private' : 'resource.open';
+  const actionKey = key === 'data' ? 'resource.public' : 'resource.open';
   link.querySelector('.coming').setAttribute('data-i18n', actionKey);
   link.querySelector('.coming').textContent = siteText(actionKey);
   if (key === 'data') link.querySelector('.release-destination').textContent = 'Hugging Face';

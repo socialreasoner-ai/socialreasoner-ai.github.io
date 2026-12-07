@@ -39,7 +39,7 @@ const SOCIAL_I18N_ROWS = [
   ["resource.releaseAria", "Release status", "资源发布状态", "Statut de publication", "Veröffentlichungsstatus", "자료 공개 현황"],
   ["resource.comingSoon", "Coming soon", "即将开放", "Bientôt disponible", "Demnächst", "공개 예정"],
   ["resource.open", "Open resource ↗", "打开资源 ↗", "Ouvrir la ressource ↗", "Ressource öffnen ↗", "자료 열기 ↗"],
-  ["resource.private", "Private repository ↗", "私有仓库 ↗", "Dépôt privé ↗", "Privates Repository ↗", "비공개 저장소 ↗"],
+  ["resource.public", "Public dataset ↗", "公开数据集 ↗", "Jeu de données public ↗", "Öffentlicher Datensatz ↗", "공개 데이터셋 ↗"],
   ["hero.globeAria", "Interactive globe showing respondent counts by survey region", "按调查地区显示受访者数量的交互式地球", "Globe interactif indiquant le nombre de répondants par région d’enquête", "Interaktiver Globus mit Befragtenzahlen nach Erhebungsregion", "조사 지역별 응답자 수를 보여 주는 대화형 지구본"],
   ["hero.canvasAria", "Drag to rotate the world globe. Select a dataset or region using the controls below for keyboard access.", "拖动地球进行旋转。使用下方控件可通过键盘选择数据集或地区。", "Faites glisser le globe pour le faire tourner. Utilisez les commandes ci-dessous pour choisir un jeu de données ou une région au clavier.", "Ziehen Sie den Globus zum Drehen. Mit den Steuerelementen unten können Sie Datensatz oder Region per Tastatur wählen.", "지구본을 드래그해 회전하세요. 키보드로는 아래 조작 도구에서 데이터셋이나 지역을 선택하세요."],
   ["hero.geoCoverage", "SURVEY COVERAGE", "调查覆盖范围", "COUVERTURE DES ENQUÊTES", "UMFRAGEABDECKUNG", "조사 지역 분포"],
