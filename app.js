@@ -1,6 +1,6 @@
-/* When resources are published, replace the empty strings with their final URLs. */
+/* Set resource URLs when their repositories are available. */
 const RELEASE_URLS = {
-  data: '',  // Hugging Face dataset
+  data: 'https://huggingface.co/datasets/tsinghua-fib-lab/SocialReasoner',
   code: '',  // GitHub repository
   model: ''  // Hugging Face model
 };
@@ -243,8 +243,10 @@ Object.entries(RELEASE_URLS).forEach(([key, raw]) => {
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
   link.innerHTML = original.innerHTML;
-  link.querySelector('.coming').setAttribute('data-i18n', 'resource.open');
-  link.querySelector('.coming').textContent = siteText('resource.open');
+  const actionKey = key === 'data' ? 'resource.private' : 'resource.open';
+  link.querySelector('.coming').setAttribute('data-i18n', actionKey);
+  link.querySelector('.coming').textContent = siteText(actionKey);
+  if (key === 'data') link.querySelector('.release-destination').textContent = 'Hugging Face';
   original.replaceWith(link);
   const heroItem = document.querySelector(`[data-release-mini="${key}"]`);
   if (heroItem) {
