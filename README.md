@@ -17,17 +17,11 @@ GitHub Pages publishes the root of the `main` branch. Push website changes to th
 
 ## Release links
 
-Set the three entries of `RELEASE_URLS` at the top of `app.js` when ready:
-
-- `data`: the Hugging Face dataset URL
-- `code`: the GitHub code repository URL
-- `model`: the Hugging Face model URL
-
-The Data link opens the three local downloads when no external dataset URL is configured. Code and model links show their release status.
+The Data link in the homepage Resources section opens the public [SocialReasoner dataset on Hugging Face](https://huggingface.co/datasets/tsinghua-fib-lab/SocialReasoner). Its destination is set in `index.html`. Set the `code` and `model` entries in `RELEASE_URLS` in `app.js` when their repositories are available.
 
 ## Content
 
-The Results section reports the original model evaluations. The geographic and demographic explorers cover 12 datasets. The Resources section links directly to each behavioral dataset and its geographic coverage.
+The Results section reports the original model evaluations. The geographic and demographic explorers cover 12 datasets.
 
 The project is presented as a research preview. Release URLs and final publication metadata can be added when available.
 

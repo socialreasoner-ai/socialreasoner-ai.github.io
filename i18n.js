@@ -12,7 +12,7 @@ const SOCIAL_I18N_ROWS = [
   ["nav.idea", "Overview", "概览", "Aperçu", "Überblick", "개요"],
   ["nav.approach", "Method", "方法", "Méthode", "Methode", "방법"],
   ["nav.evidence", "Results", "结果", "Résultats", "Ergebnisse", "결과"],
-  ["nav.coverage", "Data", "数据", "Données", "Daten", "데이터"],
+  ["nav.coverage", "Coverage", "数据覆盖", "Couverture", "Abdeckung", "조사 범위"],
   ["nav.release", "Resources", "资源", "Ressources", "Ressourcen", "자료"],
   ["nav.resources", "Explore resources", "查看资源", "Explorer les ressources", "Ressourcen ansehen", "자료 살펴보기"],
   ["nav.resourcesShort", "Resources ↗", "资源 ↗", "Ressources ↗", "Ressourcen ↗", "자료 ↗"],
@@ -27,12 +27,7 @@ const SOCIAL_I18N_ROWS = [
   ["resource.data", "Data", "数据", "Données", "Daten", "데이터"],
   ["resource.code", "Code", "代码", "Code", "Code", "코드"],
   ["resource.model", "Models", "模型", "Modèles", "Modelle", "모델"],
-  ["resource.behavioral", "Behavioral datasets", "行为研究数据集", "Jeux de données sur les comportements", "Datensätze zur Verhaltensforschung", "행동 연구 데이터셋"],
-  ["resource.downloadZip", "Download ZIP", "下载 ZIP", "Télécharger le ZIP", "ZIP herunterladen", "ZIP 다운로드"],
-  ["resource.viewGlobe", "View on globe", "在地球上查看", "Voir sur le globe", "Auf dem Globus ansehen", "지구본에서 보기"],
-  ["resource.downloads", "Dataset downloads", "下载数据集", "Télécharger les données", "Datensätze herunterladen", "데이터셋 다운로드"],
   ["stats.regions", "survey regions", "个调查地区", "régions d’enquête", "Erhebungsregionen", "개 조사 지역"],
-  ["resource.source", "Original data", "原始数据", "Données d’origine", "Originaldaten", "원본 데이터"],
   ["resource.hfSoon", "Hugging Face · Coming soon", "Hugging Face · 即将开放", "Hugging Face · Bientôt disponible", "Hugging Face · Demnächst", "Hugging Face · 공개 예정"],
   ["resource.githubSoon", "GitHub · Coming soon", "GitHub · 即将开放", "GitHub · Bientôt disponible", "GitHub · Demnächst", "GitHub · 공개 예정"],
   ["resource.upcomingAria", "Upcoming resources", "即将开放的资源", "Ressources à venir", "Künftige Ressourcen", "공개 예정 자료"],
@@ -633,11 +628,6 @@ function socialI18nApply() {
   const numberFormat = new Intl.NumberFormat(SOCIAL_INTL_LOCALES[socialI18nLanguage]);
   document.querySelectorAll("[data-study-count]").forEach(node => {
     node.textContent = numberFormat.format(Number(node.dataset.studyCount));
-  });
-  document.querySelectorAll("[data-globe-link]").forEach(link => {
-    const url = new URL(link.href);
-    url.searchParams.set("lang", socialI18nLanguage);
-    link.href = url.href;
   });
   const select = document.getElementById("site-language");
   if (select) select.value = socialI18nLanguage;
