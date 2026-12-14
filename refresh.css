@@ -175,6 +175,7 @@ select:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visib
 .release-item strong { font-size: 24px; }
 .release-item .release-destination { font: 13px 'DM Sans',sans-serif; color: #adc1d8; }
 .release-item .coming { font: 12px 'DM Sans',sans-serif; color: #b7c8dd; margin-top: 0; grid-column: auto; }
+.release-item[data-release="model"] .coming { white-space: normal; }
 #globe, #behavioral-datasets { scroll-margin-top: 88px; }
 .site-footer { padding: 24px 0; background: #070d18; }
 .footer-simple { display: flex; justify-content: space-between; align-items: center; gap: 24px; color: #93abc2; font-size: 12px; }
