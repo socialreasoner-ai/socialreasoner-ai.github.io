@@ -1,7 +1,6 @@
-/* Set resource URLs when their repositories are available. */
+/* Set the code URL when the repository is available. */
 const RELEASE_URLS = {
-  code: '',  // GitHub repository
-  model: ''  // Hugging Face model
+  code: ''  // GitHub repository
 };
 
 document.documentElement.classList.add('has-js');

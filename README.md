@@ -17,7 +17,7 @@ GitHub Pages publishes the root of the `main` branch. Push website changes to th
 
 ## Release links
 
-The Data link in the homepage Resources section opens the public [SocialReasoner dataset on Hugging Face](https://huggingface.co/datasets/tsinghua-fib-lab/SocialReasoner). Its destination is set in `index.html`. Set the `code` and `model` entries in `RELEASE_URLS` in `app.js` when their repositories are available.
+The homepage Resources section links to the [SocialReasoner dataset](https://huggingface.co/datasets/tsinghua-fib-lab/SocialReasoner) and [SocialReasoner-4B-Preview model](https://huggingface.co/tsinghua-fib-lab/SocialReasoner-4B-Preview) on Hugging Face. Both URLs are set in `index.html`. Set the `code` entry in `RELEASE_URLS` in `app.js` when the code repository is available.
 
 ## Content
 
